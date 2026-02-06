@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PackTrack – Track Parcel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+    <div class="logo">
+        <span class="icon">📦</span>
+        <strong>PackTrack</strong>
+    </div>
+
+    <nav>
+        <a class="active">Track Parcel</a>
+        <a>Community</a>
+        <a>Report Issue</a>
+    </nav>
+
+    <button class="admin-btn" onclick="goToAdmin()">Admin Portal</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-icon">📦</div>
+        <h1>Track Your Parcel</h1>
+        <p>Enter your tracking number to see real-time updates</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="PKT-2847">
+            <button>Track</button>
+        </div>
+    </div>
+</section>
+
+<!-- CONTENT -->
+<section class="content">
+
+    <!-- TIMELINE -->
+    <div class="card timeline">
+        <h2>Tracking: PKT-2847</h2>
+        <span class="status">In Transit</span>
+
+        <ul>
+            <li class="done">Order Placed <small>Boston, MA</small></li>
+            <li class="done">Processing <small>Boston Facility</small></li>
+            <li class="done">In Transit <small>En route to New York</small></li>
+            <li class="done">Out for Delivery <small>New York, NY</small></li>
+            <li class="pending">Delivered <small>Expected by 6:00 PM</small></li>
+        </ul>
+    </div>
+
+    <!-- DETAILS -->
+    <div class="side">
+        <div class="card">
+            <h3>Parcel Details</h3>
+            <p><strong>Weight:</strong> 2.5 kg</p>
+            <p><strong>Dimensions:</strong> 30×20×15 cm</p>
+            <p><strong>From:</strong> TechStore Inc.</p>
+            <p><strong>To:</strong> John Smith</p>
+        </div>
+
+        <div class="card success">
+            <h3>Estimated Delivery</h3>
+            <p>2026-02-05 by 6:00 PM</p>
+        </div>
+
+        <button class="download-btn">Download Receipt</button>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-grid">
+        <div>
+            <strong>PackTrack</strong>
+            <p>AI-powered parcel delivery management for modern logistics.</p>
+        </div>
+
+        <div>
+            <strong>Quick Links</strong>
+            <p>Track Parcel<br>Community<br>Report Issue</p>
+        </div>
+
+        <div>
+            <strong>Support</strong>
+            <p>Help Center<br>Contact Us<br>FAQs</p>
+        </div>
+
+        <div>
+            <strong>Contact</strong>
+            <p>support@packtrack.com<br>1-800-PACKTRACK</p>
+        </div>
+    </div>
+
+    <p class="copyright">© 2026 PackTrack. All rights reserved.</p>
+</footer>
+
+<script>
+
+function goToAdmin() {
+    window.location.href = "back/dashboard.html";
+}
+
+</script>
+
+</body>
+</html>
